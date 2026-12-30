@@ -1,0 +1,13 @@
+id,item_name,category,color,brand,location,date,description,contact,status
+F-201,Dark Leather Bi-Fold Wallet,Wallet,Black,Fossil,Central Metro Station Turnstile,2026-12-10,Found black leather wallet containing a metro transit card and an ID card. Has zippered coin pouch.,station.desk@example.com,Open
+F-202,Smartphone in Clear Case,Electronics,Blue,Apple,City Library Second Floor,2026-12-12,Blue iPhone in transparent matte case discovered on a wooden reading desk.,library.info@example.com,Open
+F-203,Car Keys with Red Lanyard,Keys,Silver,Honda,Main Street Coffee Bar,2026-12-13,Silver Honda key fob with two brass keys attached to a red fabric strap.,coffee.lostfound@example.com,Open
+F-204,Grey Backpack with Charger,Bag,Grey,North Face,Greenwood Park South Exit,2026-12-15,"Charcoal canvas backpack found on bench, contains notebook, steel bottle, and laptop cable.",park.office@example.com,Open
+F-205,White Earphone Charging Case,Electronics,White,Apple,Bus Depot Route 42,2026-12-15,AirPods case with engraved letters AK spotted under a rear passenger seat.,transit.help@example.com,Open
+F-206,Brown Strap Gold Watch,Jewelry,Gold,Seiko,Fitness Center Front Desk,2026-12-16,Analog gold wristwatch found on the bench in the men/women locker area.,gym.desk@example.com,Open
+F-207,Glasses in Hard Case,Accessories,Black,Ray-Ban,Tech Hub Lobby,2026-12-17,Black rectangular prescription spectacles inside a brown clamshell box from Conference Room B.,security.hub@example.com,Open
+F-208,Navy Metal Water Bottle,Bottle,Blue,Hydro Flask,Community Sports Complex,2026-12-18,Insulated blue bottle with straw cap and hiking mountain sticker near basketball court.,sports.desk@example.com,Open
+F-209,Foldable Dark Green Umbrella,Accessories,Green,Unknown,Westgate Mall Seating Area,2026-12-19,Small green umbrella with wooden grip left beside food court table.,mall.guest@example.com,Open
+F-210,Yellow Running Cap,Clothing,Yellow,Nike,Riverside Jogging Trail,2026-12-19,Lightweight yellow breathable sports cap found near mile marker 3.,park.office@example.com,Open
+F-211,Black Power Bank 20000mAh,Electronics,Black,Anker,University Auditorium,2026-12-20,Heavy black portable charger with dual USB ports left in row F.,front.desk@example.com,Open
+F-212,Blue Jean Jacket Size M,Clothing,Blue,Levi's,Downtown Cinema Box Office,2026-12-22,"Classic blue denim jacket found after evening show in Screen 3, features small lapel pin.",cinema.lost@example.com,Open
